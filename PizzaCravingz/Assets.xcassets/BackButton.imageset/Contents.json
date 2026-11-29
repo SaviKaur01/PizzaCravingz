@@ -1,0 +1,21 @@
+{
+  "images" : [
+    {
+      "filename" : "Instructions • Complete the assignment provided. • Zip your project and all files and upload to Slate by the due date. • This work is individual. Zero collaboration is allowed. • Use graphics to dress up your app (do not use mine). • Mar….png",
+      "idiom" : "universal",
+      "scale" : "1x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "2x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "3x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
